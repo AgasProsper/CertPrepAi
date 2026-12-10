@@ -1,6 +1,12 @@
+import json
+import sys
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
-from convert_pdfs import answer_ids, parse_block
+import convert_pdfs
+from convert_pdfs import answer_ids, find_certification_pdfs, parse_block
 
 
 class QuestionPdfConversionTests(unittest.TestCase):
@@ -61,6 +67,32 @@ B. Second option
 
     def test_answer_key_parser_stops_before_vote_text(self):
         self.assertEqual(answer_ids("Correct Answer: C Community vote currently supports Answer A"), ["C"])
+
+    def test_find_certification_pdfs_checks_root_and_pdfs_dir(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "AI-103 root.pdf").write_bytes(b"")
+            (root / "pdfs").mkdir()
+            (root / "pdfs" / "AI-103 part1.pdf").write_bytes(b"")
+            found = find_certification_pdfs(root, "AI-103")
+            self.assertEqual(sorted(p.name for p in found), ["AI-103 part1.pdf", "AI-103 root.pdf"])
+
+    def test_main_preserves_existing_banks_when_pdfs_are_absent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            data_dir = root / "src" / "data"
+            data_dir.mkdir(parents=True)
+            existing = [{"id": "AI103-001", "validationStatus": "validated"}]
+            (data_dir / "ai103.json").write_text(json.dumps(existing), encoding="utf-8")
+            report_path = data_dir / "pdf-conversion-report.json"
+            with mock.patch.object(convert_pdfs, "ROOT", root), \
+                 mock.patch.object(sys, "argv", ["convert_pdfs.py", "--output-dir", str(data_dir), "--report", str(report_path)]):
+                self.assertEqual(convert_pdfs.main(), 0)
+            self.assertEqual(json.loads((data_dir / "ai103.json").read_text(encoding="utf-8")), existing)
+            self.assertEqual(json.loads((data_dir / "ab100.json").read_text(encoding="utf-8")), [])
+            report = json.loads(report_path.read_text(encoding="utf-8"))
+            self.assertEqual(report["counts"]["AI-103"], 1)
+            self.assertEqual(report["validatedCounts"]["AI-103"], 1)
 
 
 if __name__ == "__main__":

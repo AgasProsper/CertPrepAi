@@ -162,6 +162,24 @@ def extract_pdf(path: Path, certification: str) -> tuple[list[dict[str, Any]], l
     return accepted, skipped
 
 
+def load_existing_bank(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        return []
+    try:
+        existing = json.loads(path.read_text(encoding="utf-8"))
+        return existing if isinstance(existing, list) else []
+    except (OSError, json.JSONDecodeError):
+        return []
+
+
+def find_certification_pdfs(root: Path, certification: str) -> list[Path]:
+    candidates = [*root.glob(f"{certification}*.pdf")]
+    pdfs_dir = root / "pdfs"
+    if pdfs_dir.is_dir():
+        candidates.extend(pdfs_dir.glob(f"{certification}*.pdf"))
+    return sorted(set(candidates))
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true", help="Report extraction without writing JSON")
@@ -205,19 +223,15 @@ def main() -> int:
     if args.cert:
         for code in CERTIFICATIONS:
             if code != args.cert:
-                target = args.output_dir / output_names[code]
-                if target.exists():
-                    try:
-                        existing = json.loads(target.read_text(encoding="utf-8"))
-                        output[code] = existing if isinstance(existing, list) else []
-                    except (OSError, json.JSONDecodeError):
-                        output[code] = []
-                else:
-                    output[code] = []
+                output[code] = load_existing_bank(args.output_dir / output_names[code])
     for certification in selected_certifications:
-        pdfs = sorted(ROOT.glob(f"{certification}*.pdf"))
+        pdfs = find_certification_pdfs(ROOT, certification)
         if not pdfs:
             missing.append(certification)
+            existing = load_existing_bank(args.output_dir / output_names[certification])
+            if existing:
+                output[certification] = existing
+                continue
         records: list[dict[str, Any]] = []
         for path in pdfs:
             if not args.quiet_progress:
@@ -256,6 +270,8 @@ def main() -> int:
         args.output_dir.mkdir(parents=True, exist_ok=True)
         for code, items in output.items():
             target = args.output_dir / output_names[code]
+            if code in missing and target.exists():
+                continue
             temporary = target.with_suffix(target.suffix + ".tmp")
             temporary.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             temporary.replace(target)
