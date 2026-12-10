@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "7e7fbd9d-44ac-4ff5-8e15-a1a6f47fd762",
+  "developer": {
+    "name": "CertPrep AI",
+    "websiteUrl": "https://your-app.azurestaticapps.net",
+    "privacyUrl": "https://your-app.azurestaticapps.net/privacy",
+    "termsOfUseUrl": "https://your-app.azurestaticapps.net/terms"
+  },
+  "name": { "short": "CertPrep AI", "full": "CertPrep AI Certification Practice" },
+  "description": {
+    "short": "Practice for Microsoft certifications with private, local progress tracking.",
+    "full": "A personal learning and mock examination tool for AI-103, AB-100, and GH-300. Practice data remains in the user's browser. This independent study tool is not affiliated with or endorsed by Microsoft."
+  },
+  "icons": { "color": "color.png", "outline": "outline.png" },
+  "accentColor": "#6558D3",
+  "staticTabs": [
+    {
+      "entityId": "certprep-home",
+      "name": "CertPrep AI",
+      "contentUrl": "https://your-app.azurestaticapps.net",
+      "websiteUrl": "https://your-app.azurestaticapps.net",
+      "scopes": ["personal"]
+    }
+  ],
+  "validDomains": ["your-app.azurestaticapps.net"]
+}

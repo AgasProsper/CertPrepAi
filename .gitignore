@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+certprep-ai-teams.zip
+__pycache__/
+*.py[cod]
+src/data/pdf-conversion-report.json
+pdfs

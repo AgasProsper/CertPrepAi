@@ -1,0 +1,4109 @@
+[
+  {
+    "id": "GH300-001",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which Microsoft ethical AI principle is aimed at ensuring AI systems treat all people equally?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Privacy and Security"
+      },
+      {
+        "id": "B",
+        "text": "Fairness"
+      },
+      {
+        "id": "C",
+        "text": "Reliability and Safety"
+      },
+      {
+        "id": "D",
+        "text": "Inclusiveness"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-002",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What can be done during AI development to minimize bias?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Collect massive amounts of data for training."
+      },
+      {
+        "id": "B",
+        "text": "Focus on accuracy of the data."
+      },
+      {
+        "id": "C",
+        "text": "Use diverse data, fairness metrics, and human oversight."
+      },
+      {
+        "id": "D",
+        "text": "Improve on the computational efficiency and speed."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-003",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Why is it important to ensure the security of the code used in Generative AI (Gen AI) tools?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ensuring code security prevents unauthorized access and potential data breaches."
+      },
+      {
+        "id": "B",
+        "text": "Ensuring code security enables the AI system to handle larger datasets effectively."
+      },
+      {
+        "id": "C",
+        "text": "Ensuring code security maintains the integrity of the AI system."
+      },
+      {
+        "id": "D",
+        "text": "Ensuring code security supports the development of more advanced AI features."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-004",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "A social media manager wants to use AI to filter content. How can they promote transparency in the platform’s AI operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By providing clear explanations about the types of content the AI is designed to filter and how it arrives at its conclusion."
+      },
+      {
+        "id": "B",
+        "text": "By relying on a well-regarded AI development company."
+      },
+      {
+        "id": "C",
+        "text": "By regularly updating the AI filtering algorithm."
+      },
+      {
+        "id": "D",
+        "text": "By focusing on user satisfaction with the content filtering"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-005",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot Chat utilize its training data and external sources to generate responses when answering coding questions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It primarily relies on the model’s training data to generate responses."
+      },
+      {
+        "id": "B",
+        "text": "It combines its training data set, code in user repositories, and external sources like Bing to generate responses."
+      },
+      {
+        "id": "C",
+        "text": "It uses user-provided documentation and exclusively to generate responses."
+      },
+      {
+        "id": "D",
+        "text": "It primarily uses search results from Bing to generate responses."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-006",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which principle emphasizes that AI systems should be understandable and provide clear information on how they work?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fairness"
+      },
+      {
+        "id": "B",
+        "text": "Accountability"
+      },
+      {
+        "id": "C",
+        "text": "Transparency"
+      },
+      {
+        "id": "D",
+        "text": "Inclusiveness"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-007",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following is a risk associated with using AI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AI replaces the need for developer opportunities in most fields."
+      },
+      {
+        "id": "B",
+        "text": "AI eliminated the need for data privacy regulations."
+      },
+      {
+        "id": "C",
+        "text": "AI algorithms are incapable of perpetuating existing biases."
+      },
+      {
+        "id": "D",
+        "text": "AI systems can sometimes make decisions that are difficult to interpret."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-008",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What types of prompts or code snippets might be flagged by the GitHub Copilot toxicity filter? Each correct answer presents part of the solution.\n(Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hate speech or discriminatory language (e.g., racial slurs, offensive stereotypes)"
+      },
+      {
+        "id": "B",
+        "text": "Sexually suggestive or explicit content"
+      },
+      {
+        "id": "C",
+        "text": "Code that contains logical errors or produces unexpected results"
+      },
+      {
+        "id": "D",
+        "text": "Code comments containing strong opinions or criticisms"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-009",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can the concept of fairness be integrated into the process of operating an AI tool?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Focusing on accessibility will ensure fairness."
+      },
+      {
+        "id": "B",
+        "text": "Training AI data and algorithms to be free from biases will ensure fairness."
+      },
+      {
+        "id": "C",
+        "text": "Regularly monitoring the AI tool’s performance will ensure fairness in its outputs."
+      },
+      {
+        "id": "D",
+        "text": "Focusing on collecting large datasets for training will ensure fairness."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-010",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What are the potential risks associated with relying heavily on code generated from GitHub Copilot? Each correct answer presents part of the\nsolution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot may introduce security vulnerabilities by suggesting code with known exploits."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot’s suggestions may not always reflect best practices or the latest coding standards."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot may increase development lead time by providing irrelevant suggestions."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot may decrease developer velocity by requiring too much time in prompt engineering."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-011",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Why might a Generative AI (Gen AI) tool create inaccurate outputs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Gen AI tool is programmed with a focus on creativity over factual accuracy."
+      },
+      {
+        "id": "B",
+        "text": "The Gen AI tool is experiencing downtime and is not fully recovered."
+      },
+      {
+        "id": "C",
+        "text": "The training data might contain biases or inconsistencies."
+      },
+      {
+        "id": "D",
+        "text": "The Gen AI tool is being overloaded with too many requests at once."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-012",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What should developers consider when relying on GitHub Copilot for generating code that involves statistical analysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot will automatically correct any statistical errors found in the user’s initial code."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot can independently verify the statistical significance of results."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot can design new statistical methods that have not been previously documented."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot’s suggestions are based on statistical trends and may not always apply accurately to specific datasets."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-013",
+    "certification": "GH-300",
+    "topic": "Responsible AI",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "You have a GitHub Enterprise Cloud Organization that uses GitHub Copilot in an IDE and during pull request reviews.\nThe developers at your company frequently apply GitHub Copilot-suggested changes to application code before they commit and merge the\nchanges.\nYou need to ensure that the company’s engineering policy aligns with GitHub terms for Copilot output.\nWhich statement should you include in the policy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub does not own Copilot suggestions, and developers are responsible for reviewing and deciding whether to include the suggestions in their code."
+      },
+      {
+        "id": "B",
+        "text": "GitHub and the user share ownership of Copilot suggestions, and responsibility is shared when the suggestions are accepted."
+      },
+      {
+        "id": "C",
+        "text": "GitHub does not own Copilot suggestions, and the responsibility for those suggestions transfers to GitHub when they are generated from repository code."
+      },
+      {
+        "id": "D",
+        "text": "GitHub owns Copilot suggestions until the suggestions are committed to a repository, and the repository owner becomes responsible after the commit."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-014",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is the primary role of the ‘/optimize’ slash command in Visual Studio?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translates code into a more performant language."
+      },
+      {
+        "id": "B",
+        "text": "Automatically formats the code according to the selected style guide."
+      },
+      {
+        "id": "C",
+        "text": "Summarizes your documentation into more maintainable and readable formats."
+      },
+      {
+        "id": "D",
+        "text": "Enhances the performance of the selected code by analyzing its runtime complexity."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-015",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which GitHub Copilot plan could an Azure DevOps organization use without requiring a GitHub Enterprise license?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot Enterprise"
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot for Azure DevOps"
+      },
+      {
+        "id": "C",
+        "text": "Copilot Teams"
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot Individual"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-016",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following steps correctly demonstrates how to establish an organization-wide policy for GitHub Copilot Business to restrict its use to\ncertain repositories?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Create a copilot.policy file in each repository"
+      },
+      {
+        "id": "B",
+        "text": "Create a copilot.policy in the .github repository"
+      },
+      {
+        "id": "C",
+        "text": "Configure the policies in the organization settings"
+      },
+      {
+        "id": "D",
+        "text": "Apply policies through the GitHub Actions configuration"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-017",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What type of information can you retrieve through GitHub Copilot Business Subscriptions via REST API? Each correct answer presents part of the\nsolution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "View code suggestions for a specific user"
+      },
+      {
+        "id": "B",
+        "text": "List all GitHub Copilot seat assignments for an organization"
+      },
+      {
+        "id": "C",
+        "text": "Get a summary of GitHub Copilot usage for organization members"
+      },
+      {
+        "id": "D",
+        "text": "List of all unsubscribed GitHub Copilot members within an organization"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-018",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is the best way to share feedback about GitHub Copilot Chat when using it on GitHub Mobile?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The feedback section on the GitHub website."
+      },
+      {
+        "id": "B",
+        "text": "By tweeting at GitHub’s official X (previously known as Twitter) account."
+      },
+      {
+        "id": "C",
+        "text": "Use the emojis in the Copilot Chat interface."
+      },
+      {
+        "id": "D",
+        "text": "The Settings menu in the GitHub Mobile app."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-019",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What specific function does the ‘/fix’ slash command perform?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proposes changes for detected issues, suggesting corrections for syntax errors and programming mistakes."
+      },
+      {
+        "id": "B",
+        "text": "Converts pseudocode into executable code, optimizing for readability and maintainability."
+      },
+      {
+        "id": "C",
+        "text": "Generates new code snippets based on language syntax and best practices."
+      },
+      {
+        "id": "D",
+        "text": "Initiates a code review with static analysis tools for security and logic errors."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-020",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which GitHub Copilot pricing plans include features that exclude your GitHub Copilot data like usage, prompts, and suggestions from default\ntraining GitHub Copilot? (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot Codespace"
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot Business"
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot Individual"
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot Enterprise"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-021",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "When using an IDE with a supported GitHub Copilot plug-in, which Chat features can be accessed from within the IDE? Each correct answer\npresents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Explain code and suggest improvements"
+      },
+      {
+        "id": "B",
+        "text": "Find out about releases and commits"
+      },
+      {
+        "id": "C",
+        "text": "Generate unit tests"
+      },
+      {
+        "id": "D",
+        "text": "Plan coding tasks"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-022",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which Copilot Enterprise features are available in all commercially supported IDEs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Knowledge bases"
+      },
+      {
+        "id": "B",
+        "text": "Chat"
+      },
+      {
+        "id": "C",
+        "text": "Inline suggestions"
+      },
+      {
+        "id": "D",
+        "text": "Pull request summaries"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-023",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What two options navigate to configure duplicate detection? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Organization settings → Copilot → Policies"
+      },
+      {
+        "id": "B",
+        "text": "Enterprise settings → Copilot → Policies"
+      },
+      {
+        "id": "C",
+        "text": "Repository settings → Copilot → Policies"
+      },
+      {
+        "id": "D",
+        "text": "User settings → Copilot → Policies"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-024",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What kind of insights can the GitHub Copilot usage metrics API provide to help evaluate the effectiveness of GitHub Copilot? Each correct answer\npresents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "The API can generate detailed reports on code quality improvements made by GitHub Copilot."
+      },
+      {
+        "id": "B",
+        "text": "The API can track the number of code suggestions accepted and used in the organization."
+      },
+      {
+        "id": "C",
+        "text": "The API can provide feedback on coding style and standards compliance."
+      },
+      {
+        "id": "D",
+        "text": "The API can provide Copilot Chat specific suggestions acceptance metrics."
+      },
+      {
+        "id": "E",
+        "text": "The API can refactor your code to improve productivity."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-025",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How do you generate code suggestions with GitHub Copilot in the CLI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Describe the project’s architecture → Use the copilot generate command → Accept the generated suggestion."
+      },
+      {
+        "id": "B",
+        "text": "Type out the code snippet → Use the copilot refine command to enhance it → Review the suggested command."
+      },
+      {
+        "id": "C",
+        "text": "Write code comments → Press the suggestion shortcut → Select the best suggestion from the list."
+      },
+      {
+        "id": "D",
+        "text": "Use ‘gh copilot suggest’ → Write the command you want → Select the best suggestion from the list."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-026",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following are true about code suggestions? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Code suggestions are limited to single-line suggestions"
+      },
+      {
+        "id": "B",
+        "text": "Code suggestions are guaranteed to not expose known security vulnerabilities"
+      },
+      {
+        "id": "C",
+        "text": "Code suggestions will always compile or run without modifications"
+      },
+      {
+        "id": "D",
+        "text": "You can use keyboard shortcuts to accept the next word in a suggestion"
+      },
+      {
+        "id": "E",
+        "text": "Alternative code suggestions can be shown in a new tab"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-027",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What reasons could apply if code suggestions are not working in your editor? (Choose three.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "You do not have an active internet connection"
+      },
+      {
+        "id": "B",
+        "text": "Your programming language is not supported"
+      },
+      {
+        "id": "C",
+        "text": "You are working in files included in your .gitignore"
+      },
+      {
+        "id": "D",
+        "text": "You do not have a valid GitHub Copilot license"
+      },
+      {
+        "id": "E",
+        "text": "Your content exclusion is active and blocks the use of GitHub Copilot"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-028",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can the insights gained from the metrics API be used to improve the development process in conjunction with GitHub Copilot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Real-time debugging and error resolution statistics."
+      },
+      {
+        "id": "B",
+        "text": "Automated generation of complete project documentation."
+      },
+      {
+        "id": "C",
+        "text": "Detailed analysis of GitHub Copilot’s suggestions vs. manual coding."
+      },
+      {
+        "id": "D",
+        "text": "Insights on the types of coding languages where GitHub Copilot is most helpful."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-029",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can users provide feedback about GitHub Copilot Chat using their IDE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By emailing the support team directly."
+      },
+      {
+        "id": "B",
+        "text": "Through the “Share Feedback” button in the Copilot Chat panel."
+      },
+      {
+        "id": "C",
+        "text": "By filling out a feedback form on the GitHub website."
+      },
+      {
+        "id": "D",
+        "text": "By posting on the GitHub forums."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-030",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "GitHub Copilot in the Command Line Interface (CLI) can be used to configure the following settings: Each correct answer presents part of the\nsolution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Usage analytics"
+      },
+      {
+        "id": "B",
+        "text": "The default editor"
+      },
+      {
+        "id": "C",
+        "text": "The default execution confirmation"
+      },
+      {
+        "id": "D",
+        "text": "GitHub CLI subcommands"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-031",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What types of content can GitHub Copilot Knowledge Base answer questions about? Each correct answer presents part of the solution. (Choose\nthree.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "compiled binaries"
+      },
+      {
+        "id": "B",
+        "text": "code snippets"
+      },
+      {
+        "id": "C",
+        "text": "design patterns"
+      },
+      {
+        "id": "D",
+        "text": "screenshots"
+      },
+      {
+        "id": "E",
+        "text": "documentation"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-032",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "If you are working on open source projects, GitHub Copilot Individual can be paid:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Through an invoice or a credit card"
+      },
+      {
+        "id": "B",
+        "text": "Through an Azure Subscription"
+      },
+      {
+        "id": "C",
+        "text": "Based on the payment method in your user profile"
+      },
+      {
+        "id": "D",
+        "text": "N/A - Copilot Individual is a free service for all open source projects"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-033",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is the primary purpose of organization audit logs in GitHub Copilot Business?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To track the number of lines of code suggested by Copilot"
+      },
+      {
+        "id": "B",
+        "text": "To assign software licenses within the organization"
+      },
+      {
+        "id": "C",
+        "text": "To monitor code conflicts across repositories"
+      },
+      {
+        "id": "D",
+        "text": "To monitor administrator activities and actions within the organization"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-034",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How long does GitHub retain Copilot data for Business and Enterprise? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prompts and Suggestion: Retained for 28 days"
+      },
+      {
+        "id": "B",
+        "text": "Prompts and Suggestions: Not retained"
+      },
+      {
+        "id": "C",
+        "text": "User Engagement Data: Kept for Two Years"
+      },
+      {
+        "id": "D",
+        "text": "User Engagement Data: Kept for 1 Year"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-035",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot Enterprise assist in code reviews during the pull request process? (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "It generates a prose summary and bulleted list of key changes for pull requests."
+      },
+      {
+        "id": "B",
+        "text": "It can answer questions about the changeset of the pull request."
+      },
+      {
+        "id": "C",
+        "text": "It automatically merges pull requests after an automated review."
+      },
+      {
+        "id": "D",
+        "text": "It can validate the accuracy of the changes in the pull request."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-036",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can you get multiple suggestions from GitHub Copilot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By using the inline chat functionality with the command/multiple"
+      },
+      {
+        "id": "B",
+        "text": "By using @workspace in the chat window"
+      },
+      {
+        "id": "C",
+        "text": "By opening the completions panel in your editor"
+      },
+      {
+        "id": "D",
+        "text": "By asking for multiple suggestions using comments in your code"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-037",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What GitHub Copilot pricing plan gives you access to your company’s knowledge bases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot Enterprise"
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot Individual"
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot Business"
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot Professional"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-038",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which Copilot Individual features are available when using a supported extension for Visual Studio, VS Code, or JetBrains IDEs? Each correct\nanswer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chat"
+      },
+      {
+        "id": "B",
+        "text": "Pull Request Diff Analysis"
+      },
+      {
+        "id": "C",
+        "text": "Code suggestions"
+      },
+      {
+        "id": "D",
+        "text": "Knowledge Base"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-039",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "An independent contractor develops applications for a variety of different customers. Assuming no concerns from their customers, which GitHub\nCopilot plan is best suited?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot Individual"
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot Enterprise"
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot Business"
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot Teams"
+      },
+      {
+        "id": "E",
+        "text": "GitHub Copilot Business for non-GHE Customers"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-040",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What configuration needs to be set to get help from Microsoft and GitHub protecting against IP infringement while using GitHub Copilot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enforce blocking of MIT or GPL licensed code"
+      },
+      {
+        "id": "B",
+        "text": "Enable GitHub Copilot license checking"
+      },
+      {
+        "id": "C",
+        "text": "Suggestions matching public code to ‘blocked’. You need to check code suggestions yourself before accepting"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-041",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which GitHub Copilot plan allows for prompt and suggestion collection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot Individuals"
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot Codespace"
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot Business"
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot Enterprise"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-042",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot Chat help in understanding the existing codebase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By automatically refactoring code to improve readability."
+      },
+      {
+        "id": "B",
+        "text": "By providing visual diagrams of the code structure."
+      },
+      {
+        "id": "C",
+        "text": "By running code linters and formatters."
+      },
+      {
+        "id": "D",
+        "text": "By answering questions about the code and generating explanations."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-043",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How is GitHub Copilot Individual billed? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Free (not billed) for all open source projects"
+      },
+      {
+        "id": "B",
+        "text": "Monthly, as metered service based on actual consumption"
+      },
+      {
+        "id": "C",
+        "text": "Annually as a subscription"
+      },
+      {
+        "id": "D",
+        "text": "Monthly as a subscription"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-044",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which REST API endpoint is used to modify details about a GitHub Copilot Business subscription? Each correct answer part of the solution.\n(Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add teams to the Copilot subscription for an organization."
+      },
+      {
+        "id": "B",
+        "text": "Remove teams from the Copilot subscription for an organization."
+      },
+      {
+        "id": "C",
+        "text": "Upgrade or downgrade the subscription tier"
+      },
+      {
+        "id": "D",
+        "text": "Migrate Copilot seat assignments between GitHub organizations"
+      },
+      {
+        "id": "E",
+        "text": "Reassign Copilot seats based on GitHub repository size"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-045",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following is the correct way to access the audit log events for GitHub Copilot Business?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use the Audit log section in the organization’s GitHub settings"
+      },
+      {
+        "id": "B",
+        "text": "Navigate to the Insights tab in the repository settings"
+      },
+      {
+        "id": "C",
+        "text": "Use the Code tab in the GitHub repository"
+      },
+      {
+        "id": "D",
+        "text": "Navigate to the Security tab in the organization’s GitHub settings"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-046",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following is correct about GitHub Copilot Knowledge Bases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All file types are indexed"
+      },
+      {
+        "id": "B",
+        "text": "Indexing is static"
+      },
+      {
+        "id": "C",
+        "text": "All repos are indexed"
+      },
+      {
+        "id": "D",
+        "text": "It is an Enterprise feature"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-047",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What method can be used to interact with GitHub Copilot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From a watch window in an IDE debug session"
+      },
+      {
+        "id": "B",
+        "text": "By using a properly configured GitHub CLI"
+      },
+      {
+        "id": "C",
+        "text": "From a web browser at https://github.copilot.com"
+      },
+      {
+        "id": "D",
+        "text": "By using chat capabilities in NeoVim"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-048",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "A company is currently storing code in BitBucket and would like to use GitHub Copilot. Which GitHub Copilot plan will be most cost effective to\nallow them to manage users with their Identity Provider (e.g. Okta)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot Individual"
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot Enterprise"
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot Teams"
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot Business for non-GHE customers"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-049",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "HOTSPOT\nYou start GitHub Copilot CLI from a directory named /repo/app.\nYou store test files in a directory named /repo/tests.\nYou need to add /repo/tests as a trusted directory without restarting GitHub Copilot CLI. The solution must ensure that GitHub Copilot can access\nand modify the files.\nHow should you complete the command? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-050",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "DRAG DROP\nYou have a GitHub Copilot subscription.\nYou need to start an interactive GitHub Copilot CLI session from the root folder of a project.\nIf you are NOT authenticated, GitHub Copilot must prompt you to sign in.\nWhich four actions should you perform in sequence? To answer, move the appropriate actions from the list of actions to the answer area and\narrange them in the correct order.\nNext Questions \nBrowse atleast 50% to increase passing rate\nViewing page 1 out of 3 pages.\nViewing questions 1-50 out of 138 questions",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-051",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "HOTSPOT\nYou are deploying a new development environment to a Windows 11 device.\nYou need to install GitHub Copilot CLI, and then start an interactive GitHub Copilot CLI session.\nWhich command should you run for each requirement? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-052",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "HOTSPOT\nYou use GitHub Copilot Chat to debug a function.\nYou discover that GitHub Copilot is using irrelevant chat threads to generate output.\nYou need to ensure that GitHub Copilot only uses new input to generate output.\nWhat should you do, and how will this affect the prompt process flow? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-053",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "DRAG DROP\nYou recently ended an interactive GitHub Copilot CLI session.\nYou need to start a new session that meets the following requirements:\n• Provides a list of previously saved interactive sessions\n• Resumes the most recently ended session\nWhich command should you run for each requirement? To answer, drag the appropriate commands to the correct requirements. Each command\nmay be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-054",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "HOTSPOT\nYou have a GitHub repository named repo1. repo1 contains a Python service named Service1 that creates GitHub issues from work items.\nService1 must be updated to apply labels based on label-mapping rules that are stored in an external system and are updated outside of repo1.\nYou open repo1 in an IDE that has GitHub Copilot Chat enabled.\nYou need to ensure that GitHub Copilot performs the following tasks:\n• Inspects the code in repo1\n• Retrieves the current label-mapping rules\n• Makes coordinated changes across multiple files\n• Proposes final edits\nThe solution must meet the following requirements:\n• Enable GitHub Copilot to take multi-step actions across the codebase.\n• Enable GitHub Copilot to use external mapping data during the tasks.\n• Minimize administrative effort.\nHow should you configure the workflow? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-055",
+    "certification": "GH-300",
+    "topic": "GitHub Copilot plans and features",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "You have a Windows development workstation that has Microsoft Visual Studio 2022 version 17.10 installed.\nYou have an active GitHub Copilot plan.\nYou plan to start using GitHub Copilot code suggestions in Visual Studio.\nYou need to ensure that the code suggestions are available in Visual Studio. The solution must minimize administrative effort.\nWhat should you do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From Visual Studio Marketplace, install the GitHub Copilot extension."
+      },
+      {
+        "id": "B",
+        "text": "Sign in to Visual Studio by using your GitHub account."
+      },
+      {
+        "id": "C",
+        "text": "Install Node.js 18 or later on the workstation."
+      },
+      {
+        "id": "D",
+        "text": "From the Visual Studio terminal, run copilot setup."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-056",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is a likely effect of GitHub Copilot being trained on commonly used code patterns?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suggest completely novel projects, while reducing time on a project."
+      },
+      {
+        "id": "B",
+        "text": "Suggest innovative coding solutions that are not yet popular."
+      },
+      {
+        "id": "C",
+        "text": "Suggest homogeneous solutions if provided a diverse data set."
+      },
+      {
+        "id": "D",
+        "text": "Suggest code snippets that reflect the most common practices in the training data."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-057",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot typically handle code suggestions that involve deprecated features or syntax of programming languages?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot always filters out deprecated elements to promote the use of current standards."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot may suggest deprecated syntax or features if they are present in its training data."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot rejects all prompts involving deprecated features to avoid compilation errors."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot automatically updates deprecated features in its suggestions to the latest version."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-058",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Identify the steps involved in the life cycle of a GitHub Copilot code suggestion? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Processing telemetry data"
+      },
+      {
+        "id": "B",
+        "text": "Generate suggestions"
+      },
+      {
+        "id": "C",
+        "text": "Retraining the model"
+      },
+      {
+        "id": "D",
+        "text": "Storing user data"
+      },
+      {
+        "id": "E",
+        "text": "Capturing the user’s context"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-059",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What role does the pre-processing of user input play in the data flow of GitHub Copilot Chat?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It formats the output response before presenting it to the user."
+      },
+      {
+        "id": "B",
+        "text": "It filters out irrelevant information from the user’s input prompt."
+      },
+      {
+        "id": "C",
+        "text": "It enriches the input prompt with additional context before passing it to the language model."
+      },
+      {
+        "id": "D",
+        "text": "It directly generates a response based on the user’s input prompt."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-060",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What are the additional checks that need to pass before the GitHub Copilot responses are submitted to the user? Each correct answer presents\npart of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Code quality"
+      },
+      {
+        "id": "B",
+        "text": "Compatibility with user-specific settings"
+      },
+      {
+        "id": "C",
+        "text": "Performance benchmarking"
+      },
+      {
+        "id": "D",
+        "text": "Suggestions matching public code (optional based on settings)"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-061",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What are the potential limitations of GitHub Copilot Chat? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ability to handle complex code structures"
+      },
+      {
+        "id": "B",
+        "text": "Limited training data"
+      },
+      {
+        "id": "C",
+        "text": "Extensive support for all programming languages"
+      },
+      {
+        "id": "D",
+        "text": "No biases in code suggestions"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-062",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is the impact of the “Fill-In-the-Middle” (FIM) technique on GitHub Copilot’s code suggestions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Improves suggestions by considering both the prefix and suffix of the code, filling in the middle part more accurately."
+      },
+      {
+        "id": "B",
+        "text": "Restricts Copilot to use only external databases for generating code suggestions."
+      },
+      {
+        "id": "C",
+        "text": "Allows Copilot to generate suggestions based only on the prefix of the code."
+      },
+      {
+        "id": "D",
+        "text": "Ignores both the prefix and suffix of the code, focusing only on user comments for context."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-063",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following statements correctly describes how GitHub Copilot Individual uses prompt data? Each correct answer presents part of the\nsolution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Real-time user input helps generate context-aware code suggestions."
+      },
+      {
+        "id": "B",
+        "text": "Prompt data is used internally by GitHub for improving the search engine."
+      },
+      {
+        "id": "C",
+        "text": "Prompt data is used to train machine learning models for better code suggestions."
+      },
+      {
+        "id": "D",
+        "text": "Prompt data is stored unencrypted for faster processing."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-064",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is used by GitHub Copilot in the IDE to determine the prompt context?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Information from the IDE like open tabs, cursor location, selected code."
+      },
+      {
+        "id": "B",
+        "text": "All the code visible in the current IDE."
+      },
+      {
+        "id": "C",
+        "text": "All the code in the current repository and any git submodules."
+      },
+      {
+        "id": "D",
+        "text": "The open tabs in the IDE and the current folder of the terminal."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-065",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following does GitHub Copilot’s LLM derive context from when producing a response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Version control system integrated with the IDE"
+      },
+      {
+        "id": "B",
+        "text": "Syntax highlighting scheme of the code in the IDE"
+      },
+      {
+        "id": "C",
+        "text": "Frequency of commits to the repository"
+      },
+      {
+        "id": "D",
+        "text": "Neighboring or related files within a project"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-066",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is a benefit of using custom models in GitHub Copilot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Responses use the organization’s LLM engine"
+      },
+      {
+        "id": "B",
+        "text": "Responses are faster to produce and appear sooner"
+      },
+      {
+        "id": "C",
+        "text": "Responses are guaranteed to be correct"
+      },
+      {
+        "id": "D",
+        "text": "Responses use practices and patterns in your repositories"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-067",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot identify matching code and ensure that public code is appropriately handled or blocked? Each correct answer presents\npart of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Implementing safeguards to detect and avoid suggesting verbatim snippets from public code"
+      },
+      {
+        "id": "B",
+        "text": "Filtering out suggestions that match code from public repositories"
+      },
+      {
+        "id": "C",
+        "text": "Using machine learning models trained only on private repositories"
+      },
+      {
+        "id": "D",
+        "text": "Reviewing and storing user-specific private repository data for future suggestions"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-068",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot utilize chat history to enhance its code completion capabilities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By sharing chat history with third-party services to improve integration and functionality."
+      },
+      {
+        "id": "B",
+        "text": "By analyzing past chat interactions to identify common programming patterns and errors."
+      },
+      {
+        "id": "C",
+        "text": "By logging chat history to monitor user activity and ensure compliance with coding standards."
+      },
+      {
+        "id": "D",
+        "text": "By using chat history to offer personalized code snippets based on previous prompts."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-069",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is the main purpose of the duplication detection filter in GitHub Copilot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To compare user-generated code against a private repository for potential matches."
+      },
+      {
+        "id": "B",
+        "text": "To encourage the user to follow coding best practices preventing code duplication."
+      },
+      {
+        "id": "C",
+        "text": "To allow administrators to control which suggestions are visible to developers based on custom criteria."
+      },
+      {
+        "id": "D",
+        "text": "To detect and block suggestions that match public code snippets on GitHub if they contain about 150 characters."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-070",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Where is the proxy service hosted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amazon Web Service"
+      },
+      {
+        "id": "B",
+        "text": "Self hosted"
+      },
+      {
+        "id": "C",
+        "text": "Microsoft Azure"
+      },
+      {
+        "id": "D",
+        "text": "Google Cloud Platform"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-071",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can GitHub Copilot assist developers during the requirements analysis phase of the Software Development Life Cycle (SDLC)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By managing stakeholder communication and meetings."
+      },
+      {
+        "id": "B",
+        "text": "By automatically generating detailed requirements documents."
+      },
+      {
+        "id": "C",
+        "text": "By providing templates and code snippets that help in documenting requirements."
+      },
+      {
+        "id": "D",
+        "text": "By identifying and fixing potential requirement conflicts when using /help."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-072",
+    "certification": "GH-300",
+    "topic": "How GitHub Copilot works and handles data",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can you improve the context used by GitHub Copilot? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "By adding variables (#selection) to your prompt"
+      },
+      {
+        "id": "B",
+        "text": "By adding the full file paths to your prompt of important files"
+      },
+      {
+        "id": "C",
+        "text": "By adding the important files to your .gitconfig"
+      },
+      {
+        "id": "D",
+        "text": "By opening the relevant tabs in your IDE"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-073",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "When crafting prompts for GitHub Copilot, what is a recommended strategy to enhance the relevance of the generated code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keep the prompt as short as possible, using single words or brief phrases."
+      },
+      {
+        "id": "B",
+        "text": "Provide examples of expected input and output within the prompt."
+      },
+      {
+        "id": "C",
+        "text": "Avoid mentioning the programming language to allow for more flexible suggestions."
+      },
+      {
+        "id": "D",
+        "text": "Write the prompt in natural language without any programming language."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-074",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is zero-shot prompting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giving GitHub Copilot examples of the algorithm and outcome you want to use"
+      },
+      {
+        "id": "B",
+        "text": "Only giving GitHub Copilot a question as a prompt and no examples"
+      },
+      {
+        "id": "C",
+        "text": "Giving GitHub Copilot examples of the problem you want to solve"
+      },
+      {
+        "id": "D",
+        "text": "Giving as little context to GitHub Copilot as possible"
+      },
+      {
+        "id": "E",
+        "text": "Telling GitHub Copilot it needs to show only the correct answer"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-075",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What are the different ways to give context to GitHub Copilot to get more precise responses? Each correct answer presents part of the solution.\n(Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Engage with chat participants such as @workspace to incorporate collaborative context into the responses."
+      },
+      {
+        "id": "B",
+        "text": "Access developer’s previous projects and code repositories to understand their coding style without explicit permission."
+      },
+      {
+        "id": "C",
+        "text": "Utilize to interpret developer’s thoughts and intentions without any code or comments."
+      },
+      {
+        "id": "D",
+        "text": "Utilize chat variables like #file and #editors to anchor the conversation within the specific context of the files or editors in use."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-076",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Select a strategy to increase the performance of GitHub Copilot Chat.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a single GitHub Copilot Chat query to find resolutions for the collection of technical requirements"
+      },
+      {
+        "id": "B",
+        "text": "Optimize the usage of memory-intensive operations within generated code"
+      },
+      {
+        "id": "C",
+        "text": "Apply prompt engineering techniques to be more specific"
+      },
+      {
+        "id": "D",
+        "text": "Limit the number of concurrent users accessing GitHub Copilot Chat"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-077",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is few-shot prompting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Telling GitHub Copilot to try multiple times to answer the prompt"
+      },
+      {
+        "id": "B",
+        "text": "Telling GitHub Copilot to iterate several times on the answer before returning it to you"
+      },
+      {
+        "id": "C",
+        "text": "Telling GitHub Copilot from which sources it should base the response on"
+      },
+      {
+        "id": "D",
+        "text": "Telling GitHub Copilot about the mechanism you want it to use and how to incorporate that into the response"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-078",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What role does chat history play in GitHub Copilot’s code suggestions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chat history is irrelevant to GitHub Copilot and does not affect its functionality."
+      },
+      {
+        "id": "B",
+        "text": "Chat history provides context to GitHub Copilot, improving the relevance and accuracy of its code suggestions."
+      },
+      {
+        "id": "C",
+        "text": "Chat history is stored and shared with other users to enhance collaboration."
+      },
+      {
+        "id": "D",
+        "text": "Chat history is used to train the GitHub Copilot model in real-time."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-079",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What are two techniques that can be used to improve prompts to GitHub Copilot? (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Provide specific success criteria"
+      },
+      {
+        "id": "B",
+        "text": "Provide links to supporting documentation"
+      },
+      {
+        "id": "C",
+        "text": "Provide all information about the utilized files"
+      },
+      {
+        "id": "D",
+        "text": "Provide insight on where to get the content from to get a response."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-080",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following describes role prompting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Describing in your prompt what your role is to get a better suggestion"
+      },
+      {
+        "id": "B",
+        "text": "Tell GitHub Copilot in what tone of voice it should respond"
+      },
+      {
+        "id": "C",
+        "text": "Prompt GitHub Copilot to explain what was the role of a suggestion"
+      },
+      {
+        "id": "D",
+        "text": "Giving GitHub Copilot multiple examples of the form of the data you want to use"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-081",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "HOTSPOT\nYou use GitHub Copilot Chat to generate code and documentation for a project.\nYou need to improve the clarity and quality of the GitHub Copilot Chat-generated output.\nWhich type of prompt and prompt engineering technique should you use? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-082",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "You have a GitHub repository that contains a TypeScript API.\nYou use GitHub Copilot Chat in Microsoft Visual Studio.\nYou need to generate a TypeScript function named maskAccount by using Copilot Chat. The solution must meet the following requirements:\n• Ensure that the function preserves only the last four characters when the input has more than four characters.\n• Provide enough guidance to cover edge cases.\n• Minimize follow-up prompt iterations.\nWhich prompt should you use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Create a TypeScript function named maskAccount for account numbers in logs. Return the first four characters for inputs longer than four characters. Return the original input for inputs of four or fewer characters. Include examples for “1234567890”, “1234”, and “12”."
+      },
+      {
+        "id": "B",
+        "text": "Create a TypeScript function named maskAccount for account numbers in logs. Return the last four characters for inputs longer than four characters. Return the original input for inputs of four or fewer characters. Include examples for “1234567890”, “1234”, and “12”."
+      },
+      {
+        "id": "C",
+        "text": "Create a TypeScript function named maskAccount for account numbers in logs. Replace all but the last four characters with asterisks. Return the original input for inputs of four or fewer characters. Include examples for “1234567890”, “1234”, and “12”."
+      },
+      {
+        "id": "D",
+        "text": "Create a TypeScript function named maskAccount for account numbers in logs. Return the last four characters for inputs longer than four characters. Use examples for “1234567890” and “12345”. Include handling for empty strings."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-083",
+    "certification": "GH-300",
+    "topic": "Prompt Crafting and Prompt Engineering",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "HOTSPOT\nYou are working in an interactive GitHub Copilot CLI session.\nYou have a file named src/app.js.\nThe file contains code that causes an error.\nYou need to ensure that GitHub Copilot corrects the code and uses the content of src/app.js as context.\nHow should you complete the prompt? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-084",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "In what ways can GitHub Copilot support a developer during the code refactoring process? Each correct answer presents part of the solution.\n(Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "By providing suggestions for improving code readability and maintainability based on best practices."
+      },
+      {
+        "id": "B",
+        "text": "By offering code transformation examples that enhance performance and reduce complexity."
+      },
+      {
+        "id": "C",
+        "text": "By independently ensuring compliance with regulatory standards across industries."
+      },
+      {
+        "id": "D",
+        "text": "By autonomously refactoring entire codebases to the latest programming language."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-085",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is one of the recommended practices when using GitHub Copilot Chat to enhance code quality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rely solely on Copilot’s suggestions without reviewing them."
+      },
+      {
+        "id": "B",
+        "text": "Regularly review and refactor the code suggested by Copilot."
+      },
+      {
+        "id": "C",
+        "text": "Disable Copilot’s inline suggestions."
+      },
+      {
+        "id": "D",
+        "text": "Avoid using Copilot for complex tasks."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-086",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "In what ways can GitHub Copilot contribute to the design phase of the Software Development Life Cycle (SDLC)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot can generate user interface (UI) prototypes without prompting."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot can suggest design patterns and best practices relevant to the project."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot can independently create a complete software design."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot can manage design team collaboration and version control."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-087",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Are there any limitations to consider when using GitHub Copilot for code refactoring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot may not always produce optimized or best-practice code for refactoring."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot always produces bug-free code during refactoring."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot understands the context of your entire project and refactors code accordingly."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot can only be used with a limited set of programming languages."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-088",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot assist developers in minimizing context switching?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot can predict and prevent bugs before they occur."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot allows developers to stay in their IDE."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot can completely replace the need for human collaboration."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot can automatically handle project management tasks."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-089",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What are the potential limitations of GitHub Copilot in maintaining existing codebases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot’s suggestions are always aware of the entire codebase."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot can refactor and optimize the entire codebase up to 10,000 lines of code."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot can independently manage and resolve all merge conflicts in version control."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot might not fully understand the context and dependencies within a large codebase."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-090",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can GitHub Copilot aid developers in writing documentation for their code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot can suggest summaries or descriptions based on the code’s functionality."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot can only generate content in markdown format."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot can automatically generate complete and detailed documentation."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot cannot assist in writing documentation or comments."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-091",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot assist developers in reducing the amount of manual boilerplate code they write?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By refactoring the entire codebase to eliminate boilerplate code without developer input."
+      },
+      {
+        "id": "B",
+        "text": "By suggesting code snippets that can be reused across different parts of the project."
+      },
+      {
+        "id": "C",
+        "text": "By engaging in real-time collaboration with multiple developers to write boilerplate code."
+      },
+      {
+        "id": "D",
+        "text": "By predicting future coding requirements and pre-emptively generating boilerplate code"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-092",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which scenarios can GitHub Copilot Chat be used to increase productivity? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Create a documentation file for the newly created code base."
+      },
+      {
+        "id": "B",
+        "text": "Fast tracking of release management activities to move code to production main branch."
+      },
+      {
+        "id": "C",
+        "text": "A project plan for the team needs to be generated using a project management software."
+      },
+      {
+        "id": "D",
+        "text": "A developer is added to a new project and would like to understand the current software code."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-093",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot Chat help to fix security issues in your codebase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By automatically refactoring the entire codebase to remove vulnerabilities."
+      },
+      {
+        "id": "B",
+        "text": "By annotating the given suggestions with known vulnerability patterns."
+      },
+      {
+        "id": "C",
+        "text": "By enforcing strict coding standards that prevent the introduction of vulnerabilities."
+      },
+      {
+        "id": "D",
+        "text": "By providing detailed reports on the security vulnerabilities present in the codebase."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-094",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following scenarios best describes the intended use of GitHub Copilot Chat as a tool?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A solution for software development, requiring no additional input or oversight."
+      },
+      {
+        "id": "B",
+        "text": "A productivity tool that provides suggestions, but relying on human judgement."
+      },
+      {
+        "id": "C",
+        "text": "A tool solely designed for debugging and error correction."
+      },
+      {
+        "id": "D",
+        "text": "A complete replacement for developers generating code."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-095",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following prompts can be used to guide GitHub Copilot Chat in refactoring code for quality improvements? Each correct answer\npresents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "“Suggest ways to enhance the maintainability of this code segment.”"
+      },
+      {
+        "id": "B",
+        "text": "“Show me how to improve the readability of this function.”"
+      },
+      {
+        "id": "C",
+        "text": "“Refactor my application to meet the latest coding standards.”"
+      },
+      {
+        "id": "D",
+        "text": "“Predict future coding trends and update my codebase accordingly.”"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-096",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "In what way can GitHub Copilot and GitHub Copilot Chat aid developers in modernizing applications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot can suggest modern programming patterns based on your code."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot can create and deploy full-stack applications based on a single query."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot can automatically refactor applications to align with upcoming standards."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot can directly convert legacy applications into cloud-native architectures."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-097",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can GitHub Copilot assist with code refactoring tasks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot can remove unnecessary files from the project directory."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot can suggest refactoring improvements for better code quality."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot can fix syntax errors without user input."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot can automatically rewrite code to follow best practices."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-098",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can GitHub Copilot facilitate a smoother learning experience when diving into a new programming language?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot’s /understand command will help GitHub Copilot understand code written in a targeted programming language."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot Chat can provide guidance and support for common coding tasks and challenges in the targeted programming language."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot can convert comments into code to grasp the syntax and nuances of a new programming language."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot can provide contextualized code suggestions and answer sources from an organization’s documentation."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-099",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What method can a developer use to generate sample data with GitHub Copilot? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Utilize GitHub Copilot’s capability to directly access and used databases to create sample data."
+      },
+      {
+        "id": "B",
+        "text": "Leveraging GitHub Copilot’s ability to independently initiate and manage data storage services."
+      },
+      {
+        "id": "C",
+        "text": "Leveraging GitHub Copilot’s suggestions to create a data based on API documentation in the repository."
+      },
+      {
+        "id": "D",
+        "text": "Utilizing GitHub Copilot’s ability to create fictions information from patterns in training data."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-100",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can you use GitHub Copilot to get inline suggestions for refactoring your code? (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "By using the “/fix” command in GitHub Copilot in-line chat."
+      },
+      {
+        "id": "B",
+        "text": "By adding comments to your code and triggering a suggestion."
+      },
+      {
+        "id": "C",
+        "text": "By highlighting the code, you want to fix, right-clicking, and selecting “Refactor using GitHub Copilot.”"
+      },
+      {
+        "id": "D",
+        "text": "By highlighting the code you want to fix, right-clicking, and selecting “Fix using GitHub Copilot.”"
+      },
+      {
+        "id": "E",
+        "text": "By running the gh copilot fix command."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-101",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "DRAG DROP\nYou need to develop a project by using GitHub Copilot. The project must meet the following requirements:\n• GitHub Copilot must suggest code directly as you type in the editor.\n• GitHub Copilot must help you reason through an approach before you write any code.\nWhat should you use for each requirement? To answer, drag the appropriate features to the correct requirements. Each feature may be used once,\nmore than once, or not at all. You may need to drag the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-102",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "HOTSPOT\nYou have a GitHub repository named repo1 that uses GitHub Copilot code review for a Python order-processing service. repo1 contains a pull\nrequest named PR1 that includes a Copilot-generated function named Function1. Function1 performs the following actions:\n• Builds order summaries by iterating through every order line, and then scanning a full list of products to find the matching product for each line\n• Calls get_exchange_rate(“USD”, customer_currency) during each loop iteration\nYou need to prepare review guidance so that Copilot analyses PR1 and flags any performance issues. The solution must identify the primary\noptimization for each action.\nWhich optimizations should you assign to each action? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-103",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "You have a GitHub repository named repo1 that has GitHub Copilot enabled.\nThe developers at your company use repo1 in Microsoft Visual Studio Code.\nYou need to identify potentially unoriginal suggestions and prevent secrets from being committed to repo1. The solution must ensure that the\ndevelopers can use inline GitHub Copilot suggestions in Visual Studio Code.\nWhich two actions should you perform? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Create a custom push policy and configure a code check run."
+      },
+      {
+        "id": "B",
+        "text": "Add repository custom instructions for secure coding."
+      },
+      {
+        "id": "C",
+        "text": "Enable push protection for secret scanning on repo1."
+      },
+      {
+        "id": "D",
+        "text": "Enable code referencing for GitHub Copilot completions."
+      },
+      {
+        "id": "E",
+        "text": "Disable inline GitHub Copilot suggestions in the IDE."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-104",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What two actions can you perform to improve the context used by GitHub Copilot? Each correct answer presents part of the solution.\nNOTE: Each correct answer is worth one point.",
+    "options": [
+      {
+        "id": "A",
+        "text": "By adding variables (#selection) to your prompt"
+      },
+      {
+        "id": "B",
+        "text": "By adding the important files to your .gitconfig"
+      },
+      {
+        "id": "C",
+        "text": "By adding important files to .gitignore"
+      },
+      {
+        "id": "D",
+        "text": "By opening the relevant tabs in your IDE"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-105",
+    "certification": "GH-300",
+    "topic": "Developer use cases for AI",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "You have a GitHub repository that uses GitHub Copilot.\nGitHub Copilot is blocked from suggesting changes that match public code.\nA pull request contains a GitHub Copilot code review comment that suggests a code change.\nYou need to validate the GitHub Copilot-suggested change before the change is merged. The solution must meet the following requirements:\n• Reduce the risk of accepting incorrect or insecure AI output.\n• Minimize development effort.\nWhat should you do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform a human review of the suggested change and test the code before merging."
+      },
+      {
+        "id": "B",
+        "text": "Run the existing pull request checks and merge the pull request."
+      },
+      {
+        "id": "C",
+        "text": "Change the model used by the code review and rerun the review."
+      },
+      {
+        "id": "D",
+        "text": "Apply the suggested change and merge the pull request."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-106",
+    "certification": "GH-300",
+    "topic": "Testing with GitHub Copilot",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What caution should developers exercise when using GitHub Copilot for assistance with mathematical computations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot’s capability to optimize complex mathematical algorithms beyond manual coding."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot’s ability to execute and verify mathematical results in real-time."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot’s automatic update of outdated mathematical formulas to modern standards."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot’s reliance on pattern-based responses without verifying computation accuracy."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-107",
+    "certification": "GH-300",
+    "topic": "Testing with GitHub Copilot",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "When using GitHub Copilot Chat to generate boilerplate code for various test types, how can you guide the AI to follow the testing standards of\nyour company?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By using a specific slash command in the prompt."
+      },
+      {
+        "id": "B",
+        "text": "By using a specific command in the terminal."
+      },
+      {
+        "id": "C",
+        "text": "By using a specific setting in GitHub Copilot’s configuration."
+      },
+      {
+        "id": "D",
+        "text": "By using specific prompt examples in your chat request."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-108",
+    "certification": "GH-300",
+    "topic": "Testing with GitHub Copilot",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "When using GitHub Copilot to identify missing tests in your codebase, which of the following is the most important factor to consider?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Having a high test coverage percentage in the codebase."
+      },
+      {
+        "id": "B",
+        "text": "Using well-known coding practices in your repository."
+      },
+      {
+        "id": "C",
+        "text": "Ensuring that the correct context is available to GitHub Copilot."
+      },
+      {
+        "id": "D",
+        "text": "Close all the tabs in your IDE that do not have tests in them."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-109",
+    "certification": "GH-300",
+    "topic": "Testing with GitHub Copilot",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can GitHub Copilot assist in maintaining consistency across your tests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By providing documentation references based on industry best practices."
+      },
+      {
+        "id": "B",
+        "text": "By automatically fixing all tests in the code based on the context."
+      },
+      {
+        "id": "C",
+        "text": "By identifying a pattern in the way you write tests and suggesting similar patterns for future tests."
+      },
+      {
+        "id": "D",
+        "text": "By writing the implementation code for the function based on context"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-110",
+    "certification": "GH-300",
+    "topic": "Testing with GitHub Copilot",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "When using GitHub Copilot Chat to generate unit tests, which slash command would you use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "/create-tests"
+      },
+      {
+        "id": "B",
+        "text": "/generate-tests"
+      },
+      {
+        "id": "C",
+        "text": "/tests"
+      },
+      {
+        "id": "D",
+        "text": "/init-tests"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-111",
+    "certification": "GH-300",
+    "topic": "Testing with GitHub Copilot",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following statements best describes the impact of GitHub Copilot on the software development process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It decreases software vulnerabilities from third party dependencies."
+      },
+      {
+        "id": "B",
+        "text": "It increases productivity by automating repetitive coding tasks."
+      },
+      {
+        "id": "C",
+        "text": "It reduces developer overhead by automating testing workflows."
+      },
+      {
+        "id": "D",
+        "text": "It replaces the need for developers in the software development process."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-112",
+    "certification": "GH-300",
+    "topic": "Testing with GitHub Copilot",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Identify the right use cases where GitHub Copilot Chat is most effective. Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Creation of end-to-end performance testing scenarios for a web application"
+      },
+      {
+        "id": "B",
+        "text": "Creation of a unit test scenario for newly developed Python code"
+      },
+      {
+        "id": "C",
+        "text": "Create a technical requirement specification from the business requirement documentation"
+      },
+      {
+        "id": "D",
+        "text": "Explain a legacy COBOL code and translate the code to another language like C#"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-113",
+    "certification": "GH-300",
+    "topic": "Testing with GitHub Copilot",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Why code reviewing still necessary when using GitHub Copilot to write tests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because GitHub Copilot generates the best code possible for the test scenario."
+      },
+      {
+        "id": "B",
+        "text": "Because GitHub Copilot can cover all possible scenarios in your test cases."
+      },
+      {
+        "id": "C",
+        "text": "Because GitHub Copilot replaces the need for manual testing."
+      },
+      {
+        "id": "D",
+        "text": "Because GitHub Copilot’s generated test cases may not cover all possible scenarios."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-114",
+    "certification": "GH-300",
+    "topic": "Testing with GitHub Copilot",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does the ‘/tests’ slash command assist developers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constructs detailed test documentation."
+      },
+      {
+        "id": "B",
+        "text": "Creates unit tests for the selected code."
+      },
+      {
+        "id": "C",
+        "text": "Executes test cases to find issues with the code."
+      },
+      {
+        "id": "D",
+        "text": "Integrates with external testing frameworks."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-115",
+    "certification": "GH-300",
+    "topic": "Testing with GitHub Copilot",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How can GitHub Copilot be limited when it comes to suggesting unit tests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot’s limitations in generating unit tests can vary based on the IDE version you are using."
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot primarily suggest basic unit tests that focus on core functionalities, often requiring additional input from developers for comprehensive coverage."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot can handle any complexity in code and automatically generate appropriate unit tests."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot can generate all types of unit tests, including those for edge cases and complex integration scenarios."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-116",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Where can you validate if GitHub Copilot is not returning suggestions because of content exclusions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The GitHub Copilot errors panel in your IDE"
+      },
+      {
+        "id": "B",
+        "text": "The GitHub Copilot logs on GitHub.com under your user settings"
+      },
+      {
+        "id": "C",
+        "text": "The code suggestions window will display a warning message"
+      },
+      {
+        "id": "D",
+        "text": "The GitHub Copilot icon in the status bar of the editor will display a message"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-117",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "When can GitHub Copilot still use content that was excluded using content exclusion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "When the user prompts with @workspace."
+      },
+      {
+        "id": "B",
+        "text": "When the repository level settings allow overrides by the user."
+      },
+      {
+        "id": "C",
+        "text": "If the content exclusion was configured at the enterprise level, and is overwritten at the organization level."
+      },
+      {
+        "id": "D",
+        "text": "If the contents of an excluded file are referenced in code that is not excluded, for example function calls."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-118",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What GitHub Copilot configuration needs to be enabled to protect against IP infringements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blocking license check configuration"
+      },
+      {
+        "id": "B",
+        "text": "Blocking public code matches"
+      },
+      {
+        "id": "C",
+        "text": "Allowing license check configuration"
+      },
+      {
+        "id": "D",
+        "text": "Allowing public code matches"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-119",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is a limitation of content exclusions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Content exclusions can be worked around as it is only available for Git repositories."
+      },
+      {
+        "id": "B",
+        "text": "Repository administrators and organization owners cannot manage content exclusion settings."
+      },
+      {
+        "id": "C",
+        "text": "Content exclusions are only available in the GitHub Copilot Individual plan."
+      },
+      {
+        "id": "D",
+        "text": "Content exclusions can only be configured by an enterprise administrator."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-120",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What content can be configured to be excluded with content exclusions? Each correct answer presents part of the solution. (Choose three.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gists"
+      },
+      {
+        "id": "B",
+        "text": "Repositories"
+      },
+      {
+        "id": "C",
+        "text": "Files"
+      },
+      {
+        "id": "D",
+        "text": "Lines in files"
+      },
+      {
+        "id": "E",
+        "text": "Folders"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-121",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "A team is using GitHub Copilot Individual in their daily development activities. They need to exclude specific files from being used to inform code\ncompletion suggestions.\nHow can they achieve this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Upgrade to Copilot Business"
+      },
+      {
+        "id": "B",
+        "text": "Add a .gitignore file to the repo"
+      },
+      {
+        "id": "C",
+        "text": "Have an organization owner configure content exclusions"
+      },
+      {
+        "id": "D",
+        "text": "Have a repo administrator configure content exclusions"
+      },
+      {
+        "id": "E",
+        "text": "Use the #file Chat variable to exclude the files"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-122",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What do you check when GitHub Copilot content exclusions are not working? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "If GitHub Copilot can connect to the server selected in your user settings."
+      },
+      {
+        "id": "B",
+        "text": "If the user is in an organization that has content exclusions configured."
+      },
+      {
+        "id": "C",
+        "text": "If the content exclusion settings changed in the last 30 minutes or before that."
+      },
+      {
+        "id": "D",
+        "text": "If the user is part of the content exclusion team that limits the use of content exclusions."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-123",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What practices enhance the quality of suggestions provided GitHub Copilot? (Choose three.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using meaningful variable names"
+      },
+      {
+        "id": "B",
+        "text": "Clearly defining the problem or task"
+      },
+      {
+        "id": "C",
+        "text": "Including personal information in the code comments"
+      },
+      {
+        "id": "D",
+        "text": "Providing examples of desired output"
+      },
+      {
+        "id": "E",
+        "text": "Use a gitignore file to exclude irrelevant files"
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-124",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is a key consideration when relying on GitHub Copilot Chat’s explanations of code functionality and proposed improvements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The explanations are primarily derived from user-provided documentation."
+      },
+      {
+        "id": "B",
+        "text": "The explanations are dynamically updated based on user feedback."
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot Chat uses a static database for generating explanations."
+      },
+      {
+        "id": "D",
+        "text": "Reviewing and validating the generated output for accuracy and completeness."
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-125",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot Chat ensure that a function works correctly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By automatically writing all the tests for the function."
+      },
+      {
+        "id": "B",
+        "text": "By suggesting assertions based on the code’s context and semantics."
+      },
+      {
+        "id": "C",
+        "text": "By executing the test cases to validate the correctness of the code."
+      },
+      {
+        "id": "D",
+        "text": "By writing the implementation code for the function."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-126",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is the process behind identifying public code matches when using a public code filter enabled in GitHub Copilot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Running code suggestions through filters designed to detect public code"
+      },
+      {
+        "id": "B",
+        "text": "Comparing suggestions against public code using machine learning"
+      },
+      {
+        "id": "C",
+        "text": "Reviewing the user’s browsing history to identify public repositories"
+      },
+      {
+        "id": "D",
+        "text": "Analyzing the context and structure of the code being written"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-127",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What GitHub Copilot feature can be configured at the organization level to prevent GitHub Copilot suggesting publicly available code snippets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GitHub Copilot Chat in the IDE"
+      },
+      {
+        "id": "B",
+        "text": "GitHub Copilot access to Bing"
+      },
+      {
+        "id": "C",
+        "text": "GitHub Copilot duplication detection filter"
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot Chat in GitHub Mobile"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-128",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "Which of the following GitHub Copilot Business related activities can be tracked using the organization audit logs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Accepted chat suggestions"
+      },
+      {
+        "id": "B",
+        "text": "Changes to content exclusion settings"
+      },
+      {
+        "id": "C",
+        "text": "Code suggestions made by GitHub Copilot"
+      },
+      {
+        "id": "D",
+        "text": "Suggestions blocked by duplication detection filtering"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The supplied PDF answer key identifies option B as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-129",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How long does it take content exclusion to add or be updated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Up to 30 minutes"
+      },
+      {
+        "id": "B",
+        "text": "60-90 minutes"
+      },
+      {
+        "id": "C",
+        "text": "45-60 minutes"
+      },
+      {
+        "id": "D",
+        "text": "24 hours"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The supplied PDF answer key identifies option A as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-130",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "How does GitHub Copilot suggest code optimizations for improved performance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By enforcing strict coding standards that ensure optimal performance."
+      },
+      {
+        "id": "B",
+        "text": "By providing detailed reports on the performance of the codebase."
+      },
+      {
+        "id": "C",
+        "text": "By analyzing the codebase and suggesting more efficient algorithms or data structures."
+      },
+      {
+        "id": "D",
+        "text": "By automatically rewriting the codebase to use more efficient code."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-131",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What is the correct way to exclude specific files from being used by GitHub Copilot Business during code suggestions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rename the files to include the suffix_no_copilot"
+      },
+      {
+        "id": "B",
+        "text": "Modify the .gitignore file to include the specific files"
+      },
+      {
+        "id": "C",
+        "text": "Use the GitHub Copilot settings in the user interface to exclude files"
+      },
+      {
+        "id": "D",
+        "text": "Add the specific files to a copilot .ignore file"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies option C as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-132",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What are the effects of content exclusions? Each correct answer presents part of the solution. (Choose two.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "The IDE will not count coding suggestions in the excluded content."
+      },
+      {
+        "id": "B",
+        "text": "The excluded content is no longer used while debugging the code."
+      },
+      {
+        "id": "C",
+        "text": "The excluded content is not directly available to GitHub Copilot to use a context."
+      },
+      {
+        "id": "D",
+        "text": "GitHub Copilot suggestions are no longer available in the excluded files."
+      }
+    ],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-133",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "HOTSPOT\nYou use GitHub Copilot to develop a web app named App1 in a repository named Repo1.\nRepo1 contains generated files and supporting artifacts.\nYou discover that GitHub Copilot suggestions in the IDE are being generated based on files that are NOT part of the App1 source code.\nYou need to ensure that GitHub Copilot ignores these files.\nWhat should you do? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-134",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "HOTSPOT\nYou have a GitHub repository named repo1 that uses GitHub Secret Protection and has generic secret detection enabled. repo1 has the following\nstructure:\napp.py contains the following code:\nbackup.txt contains the following:\ntemporary password for vendor portal: Vendor#7781\nweb.js contains the following code:\ndocs/incident.md contains the following:\nThe old test password was Password123! and was removed from production last week.\nA developer at your company pastes Spring2025! from backup.txt into a GitHub issue named Issue1.\nThe security team at your company reviews the generic alerts list on the Secret scanning alerts page and closes verified false positives by\nselecting False positive on the GitHub UI.\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-135",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "HOTSPOT\nYou have a GitHub Enterprise Cloud organization that has a GitHub Copilot Business license and contains the users shown in the following table.\nUser1 must review audit log events that relate to changes performed by User2 to the GitHub Copilot Business subscription.\nUser1 opens the audit log in the GitHub UI and enters the following the search string.\naction:copilot actor:“User Two”\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-136",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "single-choice",
+    "question": "What GitHub Copilot configuration needs to be enabled to protect against IP infringements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Disabling Copilot code review"
+      },
+      {
+        "id": "B",
+        "text": "Allowing Suggestions matching public code"
+      },
+      {
+        "id": "C",
+        "text": "Enabling Copilot code review"
+      },
+      {
+        "id": "D",
+        "text": "Blocking Suggestions matching public code"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies option D as correct.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "GH300-137",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "DRAG DROP\nYou have a GitHub organization that has GitHub Copilot enabled. The organization contains two repositories named repo1 and repo2. repo1\ncontains a folder named secrets. repo2 contains sensitive code.\nThe developers at your company use GitHub Copilot Chat in an IDE. Copilot Chat has repository-aware assistance enabled.\nYou need to configure GitHub Copilot to meet the following requirements:\n• Prevent files in the secrets folder from being used as context.\n• Prevent repo2 from being included in repository indexing.\n• Enable repository-aware assistance for repo1.\n• Minimize the impact on repo1 and repo2.\nWhat should you do? To answer, drag the appropriate configurations to the correct targets. Each configuration may be used once, more than once,\nor not at all. You may need to drag the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  },
+  {
+    "id": "GH300-138",
+    "certification": "GH-300",
+    "topic": "Privacy fundamentals and context exclusions",
+    "difficulty": "Medium",
+    "type": "scenario",
+    "question": "HOTSPOT\nYou have a GitHub repository that contains application code and a folder named designs that stores proprietary architecture documents.\nYou use a GitHub Copilot cloud agent on github.com to troubleshoot issues and create pull requests. Some agent tasks run tests that require an\nAPI key at runtime.\nYou need to ensure that Copilot can complete the tasks, while handling sensitive repository content and secrets responsibly. The solution must\nmeet the following requirements:\n• Prevent proprietary documents from influencing Copilot suggestions, while preserving access to the application source files.\n• Provide the API key to the Copilot cloud agent at runtime.\nWhat should you do for each requirement? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.\n Previous Questions\nBrowse atleast 50% to increase passing rate\nViewing page 3 out of 3 pages.\nViewing questions 101-138 out of 138 questions",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "source": "GH-300 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
+    "validationStatus": "draft"
+  }
+]
