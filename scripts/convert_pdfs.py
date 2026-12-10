@@ -23,8 +23,8 @@ CERTIFICATIONS = ("AB-100", "AI-103", "GH-300")
 QUESTION_MARKER = re.compile(r"Topic\s+\d+\s*Question\s*#\s*(\d+)", re.IGNORECASE)
 TOPIC_MARKER = re.compile(r"\(Topic:\s*Topic\s*\d+\s*,\s*([^)]*?)\)", re.IGNORECASE)
 OPTION_MARKER = re.compile(r"^\s*([A-F])[.)]\s*(.*?)\s*$")
-ANSWER_MARKER = re.compile(r"Correct\s+Answer\s*:\s*([^\r\n]*)", re.IGNORECASE)
-ANSWER_IDS = re.compile(r"\b([A-F])\b", re.IGNORECASE)
+ANSWER_MARKER = re.compile(r"Correct[ \t]+Answer[ \t]*:[ \t]*([^\r\n]*)", re.IGNORECASE)
+ANSWER_IDS = re.compile(r"(?<![A-Za-z0-9-])([A-F]+)(?![A-Za-z0-9-])", re.IGNORECASE)
 PAGE_NOISE = re.compile(
     r"^(?:\d{1,2}/\d{1,2}/\d{2,4},.*|https?://\S+.*|"
     r".*ExamTopics.*(?:\d+/\d+)?|\s*\d+\s*/\s*\d+\s*)$",
@@ -54,8 +54,10 @@ def answer_ids(block: str) -> list[str]:
     # The answer key is a leading sequence of option letters, not letters from
     # the subsequent community-vote prose.
     value = re.split(r"Community vote|Most Voted|Explanation|References?\s*:", value, flags=re.I)[0]
-    ids = ANSWER_IDS.findall(value)
-    return list(dict.fromkeys(letter.upper() for letter in ids))
+    ids: list[str] = []
+    for token in ANSWER_IDS.findall(value):
+        ids.extend(token.upper())
+    return list(dict.fromkeys(ids))
 
 
 def parse_options(lines: list[str]) -> tuple[list[dict[str, str]], int | None]:

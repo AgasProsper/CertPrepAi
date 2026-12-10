@@ -768,7 +768,7 @@
     "certification": "AI-103",
     "topic": "Uncategorized",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You have a Microsoft Foundry project that contains a prompt agent used by a customer support web app.\nThe agent is invoked from a Python service that does NOT run in the Foundry portal.\nYou need to implement end-to-end tracing to capture latency breakdowns and exceptions across agent runs.\nWhich two components can you use? Each correct answer presents a complete solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -792,10 +792,13 @@
         "text": "Microsoft Sentinel"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies options B, C as correct.",
     "source": "AI-103 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AI103-034",
@@ -1550,7 +1553,7 @@
     "certification": "AI-103",
     "topic": "Uncategorized",
     "difficulty": "Medium",
-    "type": "case-study",
+    "type": "multiple-choice",
     "question": "Case Study\nThis is a case study. Case studies are not timed separately from other exam sections. You can use as much exam time as you would like to\ncomplete each case study. However, there might be additional case studies or other exam sections. Manage your time to ensure that you can\ncomplete all the exam sections in the time provided. Pay attention to the Exam Progress at the top of the screen so you have sufficient time to\ncomplete any exam sections that follow this case study.\nTo answer the case study questions, you will bed to reference information that is provided in the case. Case studies and associated questions\nmight contain exhibits or other resources that provide more information about the scenario described in the case. Information provided in an\nindividual question does not apply to the other questions in the case study.\nA Review Screen will appear at the end of this case study. From the Review Screen, you can review and change your answers before you move to\nthe next exam section. After you leave this case study, you will NOT be able to return to it.\nTo start the case study\nTo display the first question in this case study, select the “Next” button. To the left of the question, a menu provides links to information such as\nbusiness requirements, the existing environment, and problem statements. Please read through all this information before answering any\nquestions. When you are ready to answer a question, select the “Question” button to return to the question.\nOverview\nCompany Information\nContoso, Ltd is a multinational retail company that builds, deploys, and manages generative AI and agent-based solutions by using Microsoft\nFoundry.\nExisting Environment\nIdentity Environment\nContoso uses Microsoft Entra ID for identity management, authentication, and authorization capabilities that enable agents to access\norganizational resources and services.\nContoso recently formed a new AI engineering team named Agent1Dev Team to optimize and maintain existing AI solutions.\nThe team collaborates with solution architects, DevOps engineers, and security engineers to design, implement. monitor, and secure AI\napplications.\nContoso also has a team named Agent1Test Team that is responsible for validating AI solutions before the solution deployments.\nGenerative Environment\nContoso has a Microsoft Foundry deployment that contains two projects named Project1 and Project2.\nProject1\nProject1 contains a customer support agent named Agent1 that assists customers with product inquiries and troubleshooting requests.\nAgent1 has the following configurations:\nAgent1 uses a base model deployment.\nA safety evaluation pipeline is NOT enabled.\nTool invocation approval workflows are NOT enabled.\nConversation memory constraints are NOT configured.\nAgent1 interacts with customers by using digital support channels and answers general questions about Contoso products.\nProject1 is deployed to an Azure region located in the European Union (EU).\nAgent1Dev Team will use Project1 to optimize and maintain Agent1.\nProject2\nProject2 contains a deployed video generation model. The marketing department at Contoso has access to Project2 and plans to use the model to\ndevelop a video creation solution.\nDevelopment of the solution is incomplete.\nData Environment\nContoso stores product-related information in Azure resources that support AI applications.\nThe Azure environment contains an Azure Blob Storage account named storage1 that stores product detail sheets for all the Contoso products.\nThe product sheets include specifications, feature descriptions, and product support information that Agent1 can use to answer customer\nquestions. The product sheets are stored in the PDF format.\nProblem Statements\nContoso identifies the following issues:\nAgent1 has only general knowledge of the Contoso products.\nA recent chat interaction with Agent1 was analyzed for sentiment. The results of the analysis have NOT been processed yet.\nAgent1 does NOT use the detailed product information in the product sheets stored in storage1 when responding to customer questions.\nThe finance department at Contoso reports that vendor invoices must be reviewed manually to ensure that the invoices match the terms defined in\nthe vendor contracts. The invoices contain tables, logos, and varied layouts that make the documents difficult to process consistently.\nRequirements\nPlanned Changes\nContoso plans to implement the following changes:\nImplement a solution for Project1 that analyzes the vendor invoices by evaluating both the visual layout and the textual content of the invoices, so\nthat the invoice details can be verified against the vendor contract terms.\nUpdate the base model deployment used by Agent1 and standardize the model version to ensure continuity and consistent responses.\nEnable Agent1 to retrieve and use the detailed product information from the product sheets stored in storage1.\nImplement an indexing solution for the product sheets that Agent1 can use to answer customer questions.\nComplete the development of the video creation solution.\nTechnical Requirements\nContoso identifies the following technical requirements:\nThe model deployment used by Agent1 must support scalable, high-throughput generative AI workloads and dynamically scale to handle variable\ncustomer support traffic, without requiring reserved throughput capacity.\nThe product sheets must be processed by using an indexing pipeline that enables semantic and vector search, so that Agent1 can retrieve the\nrelevant product information.\nResponses generated by using the product sheet information must be relevant, complete, and accurate.\nAgent1 must be able to use the product sheets to answer natural language questions about product details.\nThe model version used by Agent1 must remain consistent to ensure stable responses.\nThe data processed by the model must remain within the EU.\nSecurity and Compliance Requirements\nContoso identifies the following security and compliance requirements:\nAPI keys must NOT be used to access Foundry-deployed models.\nAccess to the Azure resources must follow the principle of least privilege.\nThe developers at Contoso must authenticate to Microsoft Foundry resources by using Microsoft Entra authentication.\nAccess to Project1 must be assigned to the members of Agent1Dev Team by using a security group named SC_Agent1_Dev.\nAccess to Project1 must be assigned to the members of Agent1Test Team by using a security group named SC_Agent1_Test.\nAgent1 must never reveal customer information, even if a document that contains customer data is added erroneously to the product sheet\nrepository in storage1.\nThe product sheets might contain images that include embedded text. Agent1 must be protected from malicious instructions potentially hidden\nwithin the images.\nBusiness Requirements\nContoso identifies the following business requirements:\nUsers that interact with Agent1 must have a personalized experience in future interactions, including the ability for Agent1 to retain conversation\ncontext and recall relevant information from previous interactions.\nAgent1 must answer questions only about the products sold by Contoso.\nYou need to configure an indexing pipeline for Agent1 to retrieve the relevant product information in storage1. The solution must meet the\ntechnical requirement.\nWhich two built-in skills should you use? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -1578,10 +1581,13 @@
         "text": "key phrase extraction"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, C as correct.",
     "source": "AI-103 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AI103-062",
@@ -1774,7 +1780,7 @@
     "certification": "AI-103",
     "topic": "Uncategorized",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You have a Microsoft Foundry project that contains a Retrieval Augmented Generation (RAG) chat solution used by customer support agents.\nYou are adding an automated pre-production evaluation step to a CI/CD pipeline named Pipeline1. The evaluation will run against a labeled test\ndataset that contains support questions and the expected grounding context.\nYou need to ensure that Pipeline1 fails if unsupported content or a retrieval mismatch exceeds a defined threshold:\n• responses include claims not supported by the retrieved source content\n• retrieved source content does not align with the labeled expected context\nWhich two built-in evaluators should you use in Pipeline1? Each correct answer presents pat of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -1798,10 +1804,13 @@
         "text": "Response Completeness"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, D as correct.",
     "source": "AI-103 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AI103-070",
@@ -1853,7 +1862,7 @@
     "certification": "AI-103",
     "topic": "Uncategorized",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You plan to configure an evaluation in Microsoft Foundry for a Retrieval Augmented Generation (RAG) chat app.\nYou need to provide scores for groundedness, relevance, and harmful content categories.\nWhich two evaluation categories can you use? Each correct answer presents a complete solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -1877,10 +1886,13 @@
         "text": "AI quality (AI assisted) metrics"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "E"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, E as correct.",
     "source": "AI-103 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AI103-073",
@@ -2912,7 +2924,7 @@
     "certification": "AI-103",
     "topic": "Uncategorized",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You are developing an application that will use Azure AI Search for internal documents.\nYou need to implement document-level filtering for Azure AI Search.\nWhich three actions should you include in the solution? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -2940,10 +2952,14 @@
         "text": "Supply the groups as a filter for the search requests"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "E",
+      "F"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, E, F as correct.",
     "source": "AI-103 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AI103-116",
@@ -3207,7 +3223,7 @@
     "certification": "AI-103",
     "topic": "Uncategorized",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You have an Azure subscription that contains a Microsoft Foundry Service resource named CSAccount1 and a virtual network named VNet1.\nCSAaccount1 is connected to VNet1.\nYou need to ensure that only specific resources can access CSAccount1. The solution must meet the following requirements:\n• Prevent external access to CSAccount1.\n• Minimize administrative effort.\nWhich two actions should you perform? Each correct answer presents part of the solution.\nNOTE: Each correct answer is worth one point.",
     "options": [
       {
@@ -3231,10 +3247,13 @@
         "text": "In VNet1, modify the virtual network settings."
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, C as correct.",
     "source": "AI-103 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AI103-128",
@@ -3389,7 +3408,7 @@
     "certification": "AI-103",
     "topic": "Uncategorized",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You use the Azure Custom Vision service to build a classifier.\nAfter training is complete, you need to evaluate the classifier.\nWhich two metrics are available for review? Each correct answer presents a complete solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -3413,10 +3432,13 @@
         "text": "recall"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "C",
+      "E"
+    ],
+    "explanation": "The supplied PDF answer key identifies options C, E as correct.",
     "source": "AI-103 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AI103-136",
@@ -3647,7 +3669,7 @@
     "certification": "AI-103",
     "topic": "Uncategorized",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You are developing a method that uses the Azure Vision in Foundry Tools client library. The method will perform optical character recognition\n(OCR) in images. The method has the following code.\nDuring testing, you discover that the call to the get_read_result method occurs before the read operation is complete.\nYou need to prevent the get_read_result method from proceeding until the read operation is complete.\nWhich two actions should you perform? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -3667,10 +3689,13 @@
         "text": "Wrap the call to get_read_result within a loop that contains a delay."
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, D as correct.",
     "source": "AI-103 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AI103-145",
@@ -4223,7 +4248,7 @@
     "certification": "AI-103",
     "topic": "Uncategorized",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You are building an app that will share user images.\nYou need to configure the app to perform the following actions when a user uploads an image:\n• Categorize the image as either a photograph or a drawing.\n• Generate a caption for the image.\nThe solution must minimize development effort.\nWhich two services should you include in the solution? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point",
     "options": [
       {
@@ -4247,10 +4272,13 @@
         "text": "image type detection in Azure Vision in Foundry Tools"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "explanation": "The supplied PDF answer key identifies options D, E as correct.",
     "source": "AI-103 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 4.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AI103-169",
@@ -4450,7 +4478,7 @@
     "certification": "AI-103",
     "topic": "Uncategorized",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You are building an app that will use the Azure Speech in Foundry Tools.\nYou need to ensure that the app can authenticate to the service by using a Microsoft Entra ID token.\nWhich two actions should you perform? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -4474,10 +4502,13 @@
         "text": "Request an X.509 certificate."
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies options B, C as correct.",
     "source": "AI-103 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 4.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AI103-179",

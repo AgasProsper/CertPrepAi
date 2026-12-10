@@ -68,6 +68,11 @@ B. Second option
     def test_answer_key_parser_stops_before_vote_text(self):
         self.assertEqual(answer_ids("Correct Answer: C Community vote currently supports Answer A"), ["C"])
 
+    def test_answer_key_parser_handles_concatenated_letters_and_blank_newline(self):
+        self.assertEqual(answer_ids("Correct Answer: AB Community vote currently supports Answer AB"), ["A", "B"])
+        self.assertEqual(answer_ids("Correct Answer: AEF"), ["A", "E", "F"])
+        self.assertEqual(answer_ids("Correct Answer:\n12/4/26, 5:43 AM AB-100"), [])
+
     def test_find_certification_pdfs_checks_root_and_pdfs_dir(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

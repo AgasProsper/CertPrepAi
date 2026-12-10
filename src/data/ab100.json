@@ -751,7 +751,7 @@
     "certification": "AB-100",
     "topic": "Plan AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "case-study",
+    "type": "multiple-choice",
     "question": "Case study\nThis is a case study. Case studies are not timed separately from other exam sections. You can use as much exam time as you would like to\ncomplete each case study. However, there might be additional case studies or other exam sections. Manage your time to ensure that you can\ncomplete all the exam sections in the time provided. Pay attention to the Exam Progress at the top of the screen so you have sufficient time to\ncomplete any exam sections that follow this case study.\nTo answer the case study questions, you will need to reference information that is provided in the case. Case studies and associated questions\nmight contain exhibits or other resources that provide more information about the scenario described in the case. Information provided in an\nindividual question does not apply to the other questions in the case study.\nA Review Screen will appear at the end of this case study. From the Review Screen, you can review and change your answers before you move to\nthe next exam section. After you leave this case study, you will NOT be able to return to it.\nTo start the case study\nTo display the first question in this case study, select the \"Next\" button. To the left of the question, a menu provides links to information such as\nbusiness requirements, the existing environment, and problem statements. Please read through all this information before answering any\nquestions. When you are ready to answer a question, select the \"Question\" button to return to the question.\nOverview\nContoso, Ltd. is a high-tech manufacturing company that uses Microsoft Dynamics 365 Finance. Dynamics 365 Supply Chain Management, and\nDynamics 365 Commerce for its North American operations. The company designs and develops innovative products that have many patents and\nproprietary technologies. The patents and engineering designs are closely guarded secrets.\nContoso executives want to integrate and adopt AI solutions to help scale the company in preparation for an anticipated period of rapid growth.\nThe company has multiple legal entities and Azure subscriptions that will be used in the adopted AI solutions.\nRequirements\nAI Adoption\nThe following executives will have specific responsibilities in the overall AI adoption:\n• Chief Technology Officer (CTO): Select one Dynamics 365 Finance, Dynamics 365 Supply Chain Management or Dynamics 365 Commerce\nprebuilt AI agent and one custom Microsoft Copilot Studio AI agent to prioritize and deploy during the initial AI adoption phase.\n• Chief Information Officer (CIO): Ensure that appropriate security labels are assigned to the data used by the AI agents.\n• Chief Financial Officer (CFO): Analyze the return on investment (ROI) for the AI agents being deployed.\n• Chief Information Security Officer (CISO): Discover and inventory AI resources for auditing.\n• Chief Executive Officer (CEO): Ensure that all solutions adhere to industry-standard responsible AI practices.\nAll AI initiatives and agents will have a detailed business use case, a defined audience profile, and an estimated ROI that will compare the cost\nsavings of the current process against the estimated costs of using the new AI solutions.\nThe company's research and development (R&D) department already has a custom Model Context Protocol (MCP) server that contains\ncomprehensive product specifications and compliance data.\nPrebuilt AI Agent\nThe CTO has NOT yet selected which prebuilt AI agent to use in Dynamics 365 Supply Chain Management. The CTO wants to view available agent\ntemplates to identify which agent will add the most business value.\nDepending on which high-priority AI agents are identified, its agent capabilities must be previewed in a discovery meeting with the relevant\nbusiness operation stakeholders.\nCustom AI Agent\nContoso has identified the following custom AI agent requirements:\n• The custom AI agent will use data from Dynamics 365 Supply Chain Management to answer questions for the manufacturing team as a low-code\nsolution.\n• The custom AI agent will be accessible from within Microsoft Teams.\n• The custom AI agent must be designed to eventually connect to other agents that can be selected based on their description.\n• The topics used in the custom AI agent will be selected based NOT on a trigger phrase, but on a description of the purpose of the query, to make\nthe interactions more conversational.\n• The custom AI agent must be able to answer questions about product specifications by using existing technologies. The product specifications\nare maintained by the R&D department.\n• The custom AI agent must be integrated with and accessible from Dynamics 365 Supply Chain Management.\n• The custom AI agent must be able to use Dynamics 365 Supply Chain Management business logic that is stored outside of the application.\nAnalysis, Reporting, and Troubleshooting\nContoso has identified the following analysis, reporting, and troubleshooting requirements:\n• The CISO will audit all the AI solutions monthly for compliance and security.\n• The CFO will analyze all the AI solutions quarterly to compare the estimated ROI against actual measured efficiencies and adoption. The CFO will\nuse the Copilot Studio agent usage estimator to perform this analysis.\n• The CISO wants to identify how much sensitive data was accessed for a given AI agent run and who accessed the data. Too much sensitive data\naccessed by a single user might indicate a high security risk.\n• The CTO wants to track user feedback on the quality of the AI agent responses during user interactions with the agents. Consistently poor\nfeedback will trigger an escalated reengineering discussion.\n• The CEO wants a quarterly assessment of all the required metrics for their specific responsibilities. The tools used for the assessments must be\nMicrosoft-recommended and must verify reliability, interpretability, fairness, and compliance.\n• The CFO wants to identify how many interactions with the AI agents are abandoned on a given day as compared to resolved conversations. Too\nmany abandoned sessions might indicate that Copilot Studio credits are being used inefficiently by end users.\nWhich two components in the custom AI agent design should the CFO evaluate in the quarterly agent analysis? Each correct answer presents part\nof the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -771,10 +771,13 @@
         "text": "the average session time per agent"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, C as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 1.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-032",
@@ -1383,7 +1386,7 @@
     "certification": "AB-100",
     "topic": "Design AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "A company plans to deploy a Microsoft Dynamics 365 Contact Center agent.\nYou need to ensure that the agent can transfer the conversation to a live customer service representative.\nWhich two components should you include in the solution? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -1407,10 +1410,13 @@
         "text": "Customer engagement hub"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "B",
+      "E"
+    ],
+    "explanation": "The supplied PDF answer key identifies options B, E as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-053",
@@ -1795,7 +1801,7 @@
     "certification": "AB-100",
     "topic": "Design AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "A company uses Microsoft Dynamics 365 to manage service operations. Dispatchers coordinate service requests, and technicians perform\nscheduled on-site work.\nYou need to design a solution that will use Microsoft Copilot to improve the efficiency of the service operations. The solution must meet the\nfollowing requirements:\n• Provide AI-driven assistance to help staff organize and resolve work orders.\n• Deliver contextual AI support to frontline workers as they prepare for and complete customer appointments.\nWhich two components should you include in the design? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -1823,10 +1829,13 @@
         "text": "the Dynamics 365 Field Service mobile app"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "E",
+      "F"
+    ],
+    "explanation": "The supplied PDF answer key identifies options E, F as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-070",
@@ -2019,7 +2028,7 @@
     "certification": "AB-100",
     "topic": "Design AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You are evaluating the outputs of a Microsoft Copilot prompt. The prompt must generate responses that meet the following requirements:\n• Include accurate information.\n• Stay within the requested task scope.\n• Use a required bullet-and-heading layout.\nDuring validation, you discover the following issues:\n• The responses include accurate information but do NOT consistently use the required layout.\n• The responses include information outside the requested task scope.\nYou need to identify which validation metrics measure the issues.\nWhich two prompt quality validation metrics should you prioritize? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -2043,10 +2052,13 @@
         "text": "Format Compliance"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "explanation": "The supplied PDF answer key identifies options D, E as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-079",
@@ -2085,7 +2097,7 @@
     "certification": "AB-100",
     "topic": "Design AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "You are designing a multi-agent solution to orchestrate a set of specialized agents.\nYou plan to include an agent that connects to a third-party data source. The agent must be discoverable and usable by users in Microsoft 365\nCopilot and Microsoft Teams.\nYou need to recommend a development strategy for the agent.\nWhich two tools should you include in the recommendation? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -2109,10 +2121,13 @@
         "text": "the Microsoft 365 Agents SDK"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "E"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, E as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-081",
@@ -2264,7 +2279,7 @@
     "certification": "AB-100",
     "topic": "Deploy AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "A company has Microsoft 365 Copilot agents.\nYou need to design a security solution for the agents. The solution must meet the following requirements:\nIdentify and mitigate potential risks that relate to AI use.\nProtect AI apps and the sensitive data processed or generated by the agents.\nSupport responsible AI governance by retaining and logging interactions, detecting policy violations, and investigating incidents.\nWhich two components should you include in the design? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -2284,10 +2299,13 @@
         "text": "Microsoft Defender"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, D as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-087",
@@ -2416,7 +2434,7 @@
     "certification": "AB-100",
     "topic": "Deploy AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "A company extends Copilot in Microsoft Dynamics 365 Customer Service.\nYou need to recommend an automated application lifecycle management (ALM) process so that the Copilot components can be safely developed,\ntested, and promoted to production.\nWhich two actions should you include in the ALM process? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -2440,10 +2458,13 @@
         "text": "Store the agent transcripts in source control."
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies options C, D as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-093",
@@ -2521,7 +2542,7 @@
     "certification": "AB-100",
     "topic": "Deploy AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "A company has a Microsoft Copilot Studio agent that provides answers based on a knowledge base for customer support.\nUsers report that, occasionally, the agent provides inaccurate answers.\nYou need to use metrics from the Analytics tab in Copilot Studio to identify the cause of the inaccuracies.\nWhich two options should you use? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -2545,17 +2566,20 @@
         "text": "quality of generated answers"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "B",
+      "E"
+    ],
+    "explanation": "The supplied PDF answer key identifies options B, E as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-098",
     "certification": "AB-100",
     "topic": "Deploy AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "A company uses a fine-tuned Microsoft Foundry model that requires frequent updates as new customer feedback becomes available.\nYou need to design an application lifecycle management (ALM) process that meets the following requirements:\nData changes must be tracked and versioned.\nThe model must be retrained consistently by using approved training data.\nWhich two actions should you include in the design? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -2579,10 +2603,13 @@
         "text": "Store the training data in Azure Blob Storage that has version control enabled."
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "E"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, E as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 2.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-099",
@@ -2728,7 +2755,7 @@
     "certification": "AB-100",
     "topic": "Deploy AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "A company has an AI solution built by using Microsoft Copilot Studio and Power Platform. The solution is used by the company's sales, marketing,\nand customer service teams.\nYou are performing a return on AI investment (ROAI) analysis to evaluate the impact of the solution.\nYou need to identify which measurable business drivers to include in the analysis.\nWhich two business drivers should you identify? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -2752,10 +2779,13 @@
         "text": "brand awareness"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, D as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-106",
@@ -2948,7 +2978,7 @@
     "certification": "AB-100",
     "topic": "Deploy AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "A company has an AI business solution that uses Microsoft Copilot Studio agents.\nYou need to recommend prompt best practices to improve the effectiveness of agent interactions.\nWhich two actions should you include in the recommendation? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -2972,10 +3002,13 @@
         "text": "Measure system resource usage during prompt processing."
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "explanation": "The supplied PDF answer key identifies options C, D as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-114",
@@ -2995,7 +3028,7 @@
     "certification": "AB-100",
     "topic": "Deploy AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "scenario",
+    "type": "multiple-choice",
     "question": "A company has Microsoft Copilot Studio agents.\nThe company plans to deploy custom connectors across development, test and production environments.\nYou need to design an application lifecycle management (ALM) process to ensure consistency and prevent direct editing in production.\nWhich two actions should you include in the design? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -3019,10 +3052,13 @@
         "text": "Include agents and connectors in a solution."
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "A",
+      "E"
+    ],
+    "explanation": "The supplied PDF answer key identifies options A, E as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-116",
@@ -3125,7 +3161,7 @@
     "certification": "AB-100",
     "topic": "Deploy AI-powered business solutions",
     "difficulty": "Medium",
-    "type": "case-study",
+    "type": "multiple-choice",
     "question": "Case study\nThis is a case study. Case studies are not timed separately from other exam sections. You can use as much exam time as you would like to\ncomplete each case study. However, there might be additional case studies or other exam sections. Manage your time to ensure that you can\ncomplete all the exam sections in the time provided. Pay attention to the Exam Progress at the top of the screen so you have sufficient time to\ncomplete any exam sections that follow this case study.\nTo answer the case study questions, you will need to reference information that is provided in the case. Case studies and associated questions\nmight contain exhibits or other resources that provide more information about the scenario described in the case. Information provided in an\nindividual question does not apply to the other questions in the case study.\nA Review Screen will appear at the end of this case study. From the Review Screen, you can review and change your answers before you move to\nthe next exam section. After you leave this case study, you will NOT be able to return to it.\nTo start the case study\nTo display the first question in this case study, select the \"Next\" button. To the left of the question, a menu provides links to information such as\nbusiness requirements, the existing environment, and problem statements. Please read through all this information before answering any\nquestions. When you are ready to answer a question, select the \"Question\" button to return to the question.\nOverview\nContoso, Ltd. is a high-tech manufacturing company that uses Microsoft Dynamics 365 Finance. Dynamics 365 Supply Chain Management, and\nDynamics 365 Commerce for its North American operations. The company designs and develops innovative products that have many patents and\nproprietary technologies. The patents and engineering designs are closely guarded secrets.\nContoso executives want to integrate and adopt AI solutions to help scale the company in preparation for an anticipated period of rapid growth.\nThe company has multiple legal entities and Azure subscriptions that will be used in the adopted AI solutions.\nRequirements\nAI Adoption\nThe following executives will have specific responsibilities in the overall AI adoption:\n• Chief Technology Officer (CTO): Select one Dynamics 365 Finance, Dynamics 365 Supply Chain Management or Dynamics 365 Commerce\nprebuilt AI agent and one custom Microsoft Copilot Studio AI agent to prioritize and deploy during the initial AI adoption phase.\n• Chief Information Officer (CIO): Ensure that appropriate security labels are assigned to the data used by the AI agents.\n• Chief Financial Officer (CFO): Analyze the return on investment (ROI) for the AI agents being deployed.\n• Chief Information Security Officer (CISO): Discover and inventory AI resources for auditing.\n• Chief Executive Officer (CEO): Ensure that all solutions adhere to industry-standard responsible AI practices.\nAll AI initiatives and agents will have a detailed business use case, a defined audience profile, and an estimated ROI that will compare the cost\nsavings of the current process against the estimated costs of using the new AI solutions.\nThe company's research and development (R&D) department already has a custom Model Context Protocol (MCP) server that contains\ncomprehensive product specifications and compliance data.\nPrebuilt AI Agent\nThe CTO has NOT yet selected which prebuilt AI agent to use in Dynamics 365 Supply Chain Management. The CTO wants to view available agent\ntemplates to identify which agent will add the most business value.\nDepending on which high-priority AI agents are identified, its agent capabilities must be previewed in a discovery meeting with the relevant\nbusiness operation stakeholders.\nCustom AI Agent\nContoso has identified the following custom AI agent requirements:\n• The custom AI agent will use data from Dynamics 365 Supply Chain Management to answer questions for the manufacturing team as a low-code\nsolution.\n• The custom AI agent will be accessible from within Microsoft Teams.\n• The custom AI agent must be designed to eventually connect to other agents that can be selected based on their description.\n• The topics used in the custom AI agent will be selected based NOT on a trigger phrase, but on a description of the purpose of the query, to make\nthe interactions more conversational.\n• The custom AI agent must be able to answer questions about product specifications by using existing technologies. The product specifications\nare maintained by the R&D department.\n• The custom AI agent must be integrated with and accessible from Dynamics 365 Supply Chain Management.\n• The custom AI agent must be able to use Dynamics 365 Supply Chain Management business logic that is stored outside of the application.\nAnalysis, Reporting, and Troubleshooting\nContoso has identified the following analysis, reporting, and troubleshooting requirements:\n• The CISO will audit all the AI solutions monthly for compliance and security.\n• The CFO will analyze all the AI solutions quarterly to compare the estimated ROI against actual measured efficiencies and adoption. The CFO will\nuse the Copilot Studio agent usage estimator to perform this analysis.\n• The CISO wants to identify how much sensitive data was accessed for a given AI agent run and who accessed the data. Too much sensitive data\naccessed by a single user might indicate a high security risk.\n• The CTO wants to track user feedback on the quality of the AI agent responses during user interactions with the agents. Consistently poor\nfeedback will trigger an escalated reengineering discussion.\n• The CEO wants a quarterly assessment of all the required metrics for their specific responsibilities. The tools used for the assessments must be\nMicrosoft-recommended and must verify reliability, interpretability, fairness, and compliance.\n• The CFO wants to identify how many interactions with the AI agents are abandoned on a given day as compared to resolved conversations. Too\nmany abandoned sessions might indicate that Copilot Studio credits are being used inefficiently by end users.\nWhich two components for the custom AI agent should you include in the application lifecycle management (AIM) process? Each correct answer\npresents part of the solution.\nNOTE: Each correct selection is worth one point.",
     "options": [
       {
@@ -3149,10 +3185,13 @@
         "text": "an X++model"
       }
     ],
-    "correctAnswers": [],
-    "explanation": "The PDF contains no extractable text answer key. Confirm the answer before using this item for grading.",
+    "correctAnswers": [
+      "C",
+      "E"
+    ],
+    "explanation": "The supplied PDF answer key identifies options C, E as correct.",
     "source": "AB-100 Microsoft Exam - Free Actual Questions and Answers _ ExamTopics PART 3.pdf",
-    "validationStatus": "draft"
+    "validationStatus": "validated"
   },
   {
     "id": "AB100-120",
